@@ -50,6 +50,7 @@ backend systems, databases, APIs, and data-driven solutions.
 
 ## 🚀 Featured Projects
 
+
 <table>
 <tr>
 <td width="50%" valign="top">
@@ -57,16 +58,31 @@ backend systems, databases, APIs, and data-driven solutions.
 <h3>📊 Procurement Analytics</h3>
 
 <p>
-Excel-based procurement analytics project analyzing supplier
-dependency, cost drivers, tax impact, and discount efficiency.
+Excel-based procurement analytics project analyzing supplier dependency, cost drivers, tax impact, and discount efficiency.
 </p>
 
-<p>
-<b>Tech:</b> Excel · Pivot Tables · Pivot Charts · KPI Analysis
-</p>
+<p><b>Tech:</b> Excel · Pivot Tables · Pivot Charts · KPI Analysis</p>
 
 <p>
 <a href="https://github.com/prayags934-sketch/procurement-efficiency-cost-control">
+<img src="https://img.shields.io/badge/View%20Project-181717?style=for-the-badge&logo=github&logoColor=white" />
+</a>
+</p>
+
+</td>
+
+<td width="50%" valign="top">
+
+<h3>📈 Power BI Business Dashboard</h3>
+
+<p>
+Interactive Power BI dashboard focused on KPI tracking, business performance analysis, visualization, and decision-making.
+</p>
+
+<p><b>Tech:</b> Power BI · DAX · Data Visualization</p>
+
+<p>
+<a href="https://github.com/prayags934-sketch/powerbi-business-dashboard">
 <img src="https://img.shields.io/badge/View%20Project-181717?style=for-the-badge&logo=github&logoColor=white" />
 </a>
 </p>
@@ -77,37 +93,13 @@ dependency, cost drivers, tax impact, and discount efficiency.
 <tr>
 <td width="50%" valign="top">
 
-<h3>📈 Power BI Business Dashboard</h3>
-
-<p>
-Interactive Power BI dashboard focused on KPI tracking, business
-performance analysis, visualization, and decision-making.
-</p>
-
-<p>
-<b>Tech:</b> Power BI · DAX · Data Visualization
-</p>
-
-<p>
-<a href="https://github.com/prayags934-sketch/powerbi-business-dashboard">
-<img src="https://img.shields.io/badge/View%20Project-181717?style=for-the-badge&logo=github&logoColor=white" />
-</a>
-</p>
-
-</td>
-
-<td width="50%" valign="top">
-
 <h3>📊 Python EDA</h3>
 
 <p>
-Exploratory data analysis project focused on identifying trends,
-distributions, relationships, and meaningful patterns in data.
+Exploratory data analysis project focused on identifying trends, distributions, relationships, and meaningful patterns in data.
 </p>
 
-<p>
-<b>Tech:</b> Python · Pandas · NumPy · Matplotlib
-</p>
+<p><b>Tech:</b> Python · Pandas · NumPy · Matplotlib</p>
 
 <p>
 <a href="https://github.com/prayags934-sketch/python-eda-project">
